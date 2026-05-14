@@ -46,7 +46,7 @@
 }
 
 .skills .skills__content ul li .image-container {
-    background-color: var(--white);
+    background-color: white;
     padding: 1.5rem;
     border-radius: 50%;
     width: 7rem;

@@ -16,25 +16,29 @@
 }
 
 .about .about__left p {
-    max-width: 40rem;
+    /* max-width: 40rem; */
     flex: 1;
     margin: 1rem 0 2rem;
-    color: var(--secondary-color); /* Cor do texto para melhor contraste */
+    color: var(--secondary-color); 
 }
 
 .about .about__left ul {
     list-style: none;
     padding: 0;
+
 }
 
 .about .about__left ul li {
     display: inline-block;
-    margin-right: 1rem;
+    background-color: white;
+    margin-top: 100px;
+    border-radius: 20%;
+    margin-left: 10px;
 }
 
 .about .about__left ul a {
     display: inline-block;
-    padding: 0.5rem;
+    padding: 4rem;
     transition: transform 0.3s;
 }
 
@@ -44,7 +48,7 @@
 
 .about .about__right {
     flex: 1;
-    max-width: 66rem;
+    /* max-width: 66rem; */
 }
 
 .about .about__right h3 {

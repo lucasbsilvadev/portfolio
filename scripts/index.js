@@ -77,7 +77,7 @@ window.addEventListener("load", function () {
 
 // Efeito de digitação no Header - CORRIGIDO
 const typingElement = document.querySelector('.typing');
-const text = "olá mundo! sou Lucas Barbosa,analista de dados";
+const text = "olá mundo! sou Lucas Barbosa, analista de dados";
 let index = 0;
 
 function type() {

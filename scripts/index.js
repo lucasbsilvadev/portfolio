@@ -72,10 +72,9 @@ window.addEventListener("load", function () {
   // Remove o preloader após a animação
   setTimeout(() => {
     preloader.remove();
-  }, 1100); // tempo igual ao da transição CSS + delay
+  }, 1100); 
 });
 
-// Efeito de digitação no Header - CORRIGIDO
 const typingElement = document.querySelector('.typing');
 const text = "olá mundo! sou Lucas Barbosa, analista de dados";
 let index = 0;

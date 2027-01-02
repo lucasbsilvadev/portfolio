@@ -1,15 +1,24 @@
 // Selecionando elementos
 const navbar = document.querySelector('.navbar');
-const mobileNavbar = document.querySelector('.mobile__links');
-const button = document.querySelector('.burger');
+const mobileNavbar = document.querySelector('.navbar__mobile');
+const button = document.querySelector('.navbar__toggle');
 const toggleDarkModeBtn = document.getElementById('toggleDarkModeBtn');
 const body = document.body;
 
 // Verifica se o botão existe antes de adicionar eventos
-if (button) {
+if (button && mobileNavbar) {
     button.addEventListener('click', function() {
-        mobileNavbar.classList.toggle('active');
-        button.classList.toggle('is-active');
+        const isOpen = mobileNavbar.classList.toggle('active');
+        button.classList.toggle('is-active', isOpen);
+        button.setAttribute('aria-expanded', String(isOpen));
+    });
+
+    mobileNavbar.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileNavbar.classList.remove('active');
+            button.classList.remove('is-active');
+            button.setAttribute('aria-expanded', 'false');
+        });
     });
 }
 
@@ -76,7 +85,7 @@ window.addEventListener("load", function () {
 });
 
 const typingElement = document.querySelector('.typing');
-const text = "olá mundo! sou Lucas Barbosa, analista de dados";
+const text = "olá mundo! sou Lucas Barbosa, desenvolvedor de software";
 let index = 0;
 
 function type() {

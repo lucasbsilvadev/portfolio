@@ -4,9 +4,9 @@
     <!-- Meta tags -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
-    <meta name="description" content="Portfólio de Lucas Barbosa, desenvolvedor de automações e analista de dados at ONZE Energia.">
+    <meta name="description" content="Portfólio de Lucas Barbosa — desenvolvedor de software com foco em aplicações web, automação e infraestrutura.">
     <!-- Título -->
-    <title>Lucas Barbosa - Portfólio</title>
+    <title>Lucas Barbosa — Desenvolvedor de software</title>
     <!-- CSS -->
     <link rel="stylesheet" href="css/extends.css">
     <!-- Fonts -->
@@ -39,12 +39,14 @@
                 <li><a href="#header">Início</a></li>
                 <li><a href="#about">Sobre</a></li>
                 <li><a href="#skills">Habilidades</a></li>
-                <!-- <li><a href="#projects">Projetos</a></li> -->
+                <li><a href="#projects">Projetos</a></li>
                 <li><a href="#footer">Contato</a></li>
                 <li> <button id="toggleDarkModeBtn">DARK MODE 🌙</button></li>
             </ul>
             <div class="navbar__mobile">
-                <!-- <img src="assets/menu.svg" alt="Menu" class="burger"> -->
+                <button class="navbar__toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
                 <ul class="mobile__links">
                     <li><a href="#header">Início</a></li>
                     <li><a href="#about">Sobre</a></li>
@@ -60,9 +62,9 @@
     <header id="header" class="max-width scroll-reveal">
         <div class="header__left">
             <h1 class="typing"></h1>
-            <p>Tenho 21 anos, moro em Brasília - DF, graduado em Análise e Desenvolvimento de Sistemas pelo UNICEUB. Atuei como estagiário no Instituto Brasília ambiental, onde lidei com dados, automações RPA e processos de ETL. Hoje presto serviços de automação e análise de dados para a Onze Energia.
+            <p>Sou desenvolvedor de software, formado em Análise e Desenvolvimento de Sistemas pelo UniCEUB. Trabalho na construção de aplicações web, automações e soluções que conectam tecnologia a problemas reais de operação.
             </p>
-            <a href="#about" class="btn btn-primary">Saiba mais!</a>
+            <a href="#projects" class="btn btn-primary">Conheça meus projetos</a>
         </div>
         <div class="header__right">
             <div class="header__image">
@@ -84,21 +86,10 @@
          
         </div>
         <div class="about__right">
-            <h3 class="tertiary-title mb-m">Experiência Prática</h3>
-            <p> 
-                No meu estágio mais recente, no Instituto Brasília Ambiental (IBRAM), atuei com automação de processos com Python, nas seguintes atividades:
-- Extração de dados de ações fiscais do SEI (Sistema Eletrônico de Informações).
-- Análise e tratamento de dados para criação de planilhas automatizadas em Excel.
-- Inserção dos dados tratados no sistema ONDA (Observatório da Natureza e Desempenho Ambiental), que mapeia as ações fiscais ambientais do Distrito Federal.
-                </p>
-            <p>
-                Em minha última experiência na Onze Energia, desenvolvi soluções voltadas à automação de processos. 
-                Dentre esses, trabalhando na estruturação de bases de dados, construção de indicadores e desenvolvimento de análises e gráficos voltados à identificação de créditos acumulados, distribuição percentual de locações de usinas, e outros.
-
-                Durante a experiência, automatizei a geração de relatórios de cobrança e propostas comerciais utilizando Microsoft Visual Basic + Word - com organização automática de pastas e arquivos - otimizando a eficiência operacional e padronização de processos.
-
-                Além disso, desenvolvi um fluxo utilizando Docker para garantir portabilidade, Python e Weasyprint p/ geração de PDF, Cloudinary para armazenamento de arquivos/organização de pastas e PostgreSQL para persistência de dados permitindo análises baseadas no histórico, integrando um pipeline completo que integra processamento, armazenamento e análise. 
-            </p>
+            <h3 class="tertiary-title mb-m">Tecnologia aplicada a problemas reais</h3>
+            <p>Minha trajetória passa por automação de processos, integração de sistemas e desenvolvimento de aplicações. No Instituto Brasília Ambiental (IBRAM), trabalhei com extração e tratamento de dados de processos fiscais, automações em Python e organização de informações para o Observatório da Natureza e Desempenho Ambiental.</p>
+            <p>Na Onze Energia, desenvolvi fluxos para geração de documentos e relatórios, além de uma solução com Python, Docker, WeasyPrint, Cloudinary e PostgreSQL para processamento, armazenamento e consulta de informações.</p>
+            <p>Atualmente, tenho aprofundado minha atuação no desenvolvimento de produtos digitais: aplicações web, e-commerce, integrações e ferramentas para simplificar rotinas de negócios. Gosto de acompanhar o ciclo inteiro — entender o contexto, modelar a solução, tomar decisões de arquitetura e transformar tudo em software utilizável.</p>
         </div>
     </section>
 
@@ -114,15 +105,15 @@
                         <img src="assets/react.png" alt="React">
                     </div>
                     <h3>React</h3>
-                    <p>Utilização de React no desenvolvimento de interfaces web responsivas com bibliotecas como MaterialUI. Manipulação do DOM e estados de aplicação.</p>
+                    <p>Desenvolvimento de interfaces e experiências web responsivas, composição de componentes e gerenciamento de estado.</p>
                 </li>
                 
                  <li class="skills__item">
                     <div class="image-container">
                         <img src="assets/cloud.svg" alt="Node.js">
                     </div>
-                    <h3> Cloud </h3>
-                    <p>Sustentação, configurações de acesso/permissões e rotinas preventivas à desastres em servidores de aplicação Azure. Monitoramento com Azure Monitor e implantação de Bancos de Dados PostgreSQL em nuvem.</p>
+                    <h3>Cloud e infraestrutura</h3>
+                    <p>Fundamentos de computação em nuvem, ambientes de aplicação, configuração de serviços, persistência de dados e organização de ambientes de desenvolvimento e produção.</p>
                 </li>
 
                 <li class="skills__item">
@@ -130,7 +121,7 @@
                         <img src="assets/postgre.png" alt="PostgreSQL">
                     </div>
                     <h3>PostgreSQL</h3>
-                    <p>Utilização do PostgreSQL para Bancos de Dados. Armazenamento, segurança e gerenciamento de dados.</p>
+                    <p>Modelagem relacional, persistência, consultas SQL e organização de dados para aplicações e processos de negócio.</p>
                 </li>
              
                    <li class="skills__item">
@@ -138,7 +129,7 @@
                         <img src="assets/py.png" alt="Python">
                     </div>
                     <h3>Python</h3>
-                    <p>Competência em Python no desenvolvimento de automações e soluções para análise, tratamento e gerenciamento de dados. Estruturação e desenvolvimento de pipelines de dados.</p>
+                    <p>Desenvolvimento de automações, APIs, integrações e rotinas de processamento. Organização de código e construção de pipelines.</p>
                 </li>
              
                 <li class="skills__item">
@@ -146,7 +137,7 @@
                         <img src="assets/git.png" alt="Git">
                     </div>
                     <h3>Git</h3>
-                    <p>Utilização da ferramenta GitHub para controle de versões do código, com entendimento de merge, PR's e outros.</p>
+                    <p>Controle de versão com Git e GitHub, organização de branches, commits, merges e revisão de alterações.</p>
                 </li>
               
                 <li>
@@ -161,7 +152,7 @@
                         <img src="assets/docker.svg" alt="JAVA">
                     </div>
                     <h3>Docker</h3>
-                    <p>Utilização de conteineres para garantir portabilidade em múltiplos ambientes (desenvolvimento, testes, staging, produção e outros). </p>
+                    <p>Containerização de aplicações e padronização de ambientes para desenvolvimento, testes e implantação. </p>
                 </li>
                       <li class="skills__item">
                     <div class="image-container">
@@ -176,42 +167,79 @@
 </section>
 
     <!-- Projetos -->
-    <!-- <section id="projects" class="projects max-width scroll-reveal">
+    <section id="projects" class="projects max-width scroll-reveal">
         <div class="projects__content">
-            <h2 class="secondary-title">Projetos em Destaque</h2>
-            <p>Confira alguns dos projetos que desenvolvi:</p>
+            <span class="projects__eyebrow">trabalho em prática</span>
+            <h2 class="secondary-title">Projetos em destaque</h2>
+            <p>Produtos e experiências digitais que desenvolvi para resolver necessidades reais de pessoas e negócios.</p>
         </div>
-        <ul> -->
-            <!-- <li class="projects__reversed-list">
-                <div class="image">
-                    <img src="assets/transaction.png" alt="Loja Virtual">
+
+        <div class="projects__list">
+            <article class="project-card">
+                <div class="project-card__intro">
+                    <div>
+                        <span class="project-card__number">01 / E-COMMERCE</span>
+                        <h3>Croma Drip</h3>
+                    </div>
+                    <span class="project-card__type">Produto comercial</span>
                 </div>
-                <div class="projects__info">
-                    <h3>Desafio Técnico - HUB XP - crud de transações</h3>
-                    <a href="https://github.com/lucasbsilvadev/hub_xp">Leia mais &rarr;</a>
+                <p class="project-card__description">Desenvolvimento de uma experiência de e-commerce para uma marca independente de streetwear, contemplando jornada de compra, autenticação, catálogo, carrinho, pagamento e administração de produtos.</p>
+                <div class="project-card__tags" aria-label="Tecnologias">
+                    <span>React</span><span>Python</span><span>Supabase</span><span>Cloudinary</span><span>Mercado Pago</span>
                 </div>
-            </li> -->
-            </li>
-              <!-- <li class="projects__reversed-list">
-                <div class="image">
-                    <img src="assets/carrent.png" alt="Loja Virtual">
+                <div class="project-gallery project-gallery--croma">
+                    <figure class="project-gallery__main"><img src="assets/projects/croma/hero-croma.webp" alt="Página inicial da Croma Drip, com identidade visual da marca" loading="lazy"><figcaption>Experiência e identidade da loja</figcaption></figure>
+                    <figure><img src="assets/projects/croma/grid-produtos-croma.webp" alt="Catálogo de produtos da Croma Drip" loading="lazy"><figcaption>Catálogo de produtos</figcaption></figure>
+                    <figure><img src="assets/projects/croma/croma-drip-carrinho.webp" alt="Carrinho de compras da Croma Drip" loading="lazy"><figcaption>Carrinho</figcaption></figure>
+                    <figure><img src="assets/projects/croma/croma-drip-pagamento.webp" alt="Tela de pagamento da Croma Drip" loading="lazy"><figcaption>Pagamento</figcaption></figure>
+                    <figure><img src="assets/projects/croma/croma-drip-login.webp" alt="Tela de autenticação da Croma Drip" loading="lazy"><figcaption>Autenticação</figcaption></figure>
+                    <figure><img src="assets/projects/croma/croma-admin-produtos.webp" alt="Painel administrativo de produtos da Croma Drip" loading="lazy"><figcaption>Administração de produtos</figcaption></figure>
                 </div>
-                <div class="projects__info">
-                    <h3>Sistema de Locadora de Carros em JAVA </h3>
-                    <h4>(repositório)</h4>
-                    <a href="https://github.com/lucasbsilvadev/locadora">Leia mais &rarr;</a>
+            </article>
+
+            <article class="project-card">
+                <div class="project-card__intro">
+                    <div>
+                        <span class="project-card__number">02 / COMÉRCIO LOCAL</span>
+                        <h3>Gelada Depósito de Bebidas</h3>
+                    </div>
+                    <span class="project-card__type">Digitalização de operação</span>
                 </div>
-            </li> -->
-            <!-- <li class="projects__reversed-list">
-                <div class="image">
-                    <img src="assets/logo_wolfgang.jpeg" alt="Lipe Consultoria" class="smaller-image">
+                <p class="project-card__description">Uma experiência de pedidos online pensada para o comércio local. O fluxo orienta o cliente da escolha dos produtos à revisão do pedido, coleta informações de entrega e encaminha o resumo para finalização pelo WhatsApp.</p>
+                <div class="project-card__tags" aria-label="Soluções">
+                    <span>Catálogo digital</span><span>Carrinho</span><span>Fluxo de pedidos</span><span>WhatsApp</span><span>UX</span>
                 </div>
-                <div class="projects__info">
-                    <h3>Landing Page - Consultoria física</h3>
-                    <a href="https://alem-da-tela.vercel.app/" target="_blank">Acesse o Projeto &rarr;</a>
+                <div class="project-gallery project-gallery--gelada">
+                    <figure class="project-gallery__main"><img src="assets/projects/gelada/gealada-home.webp" alt="Página inicial e catálogo da Gelada Depósito de Bebidas" loading="lazy"><figcaption>Catálogo digital</figcaption></figure>
+                    <figure><img src="assets/projects/gelada/gelada-carrinho.webp" alt="Carrinho de compras da Gelada" loading="lazy"><figcaption>Carrinho</figcaption></figure>
+                    <figure><img src="assets/projects/gelada/gelada-como-funciona.webp" alt="Explicação do fluxo de compra da Gelada" loading="lazy"><figcaption>Orientação de compra</figcaption></figure>
+                    <figure><img src="assets/projects/gelada/gelada-forma-de-pagamento.webp" alt="Seleção da forma de pagamento" loading="lazy"><figcaption>Forma de pagamento</figcaption></figure>
+                    <figure><img src="assets/projects/gelada/gelada-ponto-de-referencia-cliente.webp" alt="Campo para ponto de referência de entrega" loading="lazy"><figcaption>Informações de entrega</figcaption></figure>
+                    <figure><img src="assets/projects/gelada/gelada-resumo-pedido-whatsapp.webp" alt="Resumo do pedido antes do encaminhamento ao WhatsApp" loading="lazy"><figcaption>Resumo e encaminhamento</figcaption></figure>
                 </div>
-            </li>
-        </ul> -->
+            </article>
+
+            <article class="project-card">
+                <div class="project-card__intro">
+                    <div>
+                        <span class="project-card__number">03 / LANDING PAGE</span>
+                        <h3>Luis Personal</h3>
+                    </div>
+                    <span class="project-card__type">Presença digital</span>
+                </div>
+                <p class="project-card__description">Landing page para profissional de educação física, estruturando sua apresentação, metodologia de acompanhamento, diferenciais e resultados em uma jornada orientada à captação de novos alunos.</p>
+                <div class="project-card__tags" aria-label="Soluções">
+                    <span>Landing page</span><span>UX/UI</span><span>Responsividade</span><span>Conversão</span>
+                </div>
+                <div class="project-gallery project-gallery--luis">
+                    <figure class="project-gallery__main"><img src="assets/projects/luispersonal/lipe-home.webp" alt="Página inicial do site Luis Personal" loading="lazy"><figcaption>Apresentação e proposta de valor</figcaption></figure>
+                    <figure><img src="assets/projects/luispersonal/lipe-about.webp" alt="Seção sobre o profissional Luis Personal" loading="lazy"><figcaption>Sobre o profissional</figcaption></figure>
+                    <figure><img src="assets/projects/luispersonal/lipe-como-funciona.webp" alt="Seção explicando como funciona a consultoria" loading="lazy"><figcaption>Metodologia</figcaption></figure>
+                    <figure><img src="assets/projects/luispersonal/lipe-resultados-reais.webp" alt="Seção de resultados reais de alunos" loading="lazy"><figcaption>Resultados</figcaption></figure>
+                    <figure><img src="assets/projects/luispersonal/cta-lipe2.webp" alt="Chamada para ação e contato do Luis Personal" loading="lazy"><figcaption>Contato e conversão</figcaption></figure>
+                </div>
+            </article>
+        </div>
     </section>
 
     <!-- Footer -->
@@ -226,7 +254,7 @@
                 <li><a href="https://instagram.com/reissblucas" target="_blank" aria-label="Instagram"><img src="assets/instagram.svg" alt="Instagram"></a></li>
                 <li><a href="https://linkedin.com/in/lucasdosreisdev" target="_blank" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt="LinkedIn"></a></li>
             </ul>
-            <p class="footer__copyright">© 2024 Lucas Barbosa. Todos os direitos reservados</p>
+            <p class="footer__copyright">© 2027 Lucas Barbosa. Todos os direitos reservados</p>
         </div>
     </footer>
 
